@@ -1,16 +1,82 @@
-## Hi there 👋
+# Hi, I'm Nusrat Jahan 👋
 
-<!--
-**NusratJahaan/NusratJahaan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student  
+💻 Full Stack Developer (Web & Mobile)  
+🚀 Passionate about building real-world applications  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🌱 Building full-stack mobile & web applications  
+- 📱 Experienced in React Native (Expo)  
+- 🔙 Backend development with Node.js & Spring Boot  
+- 🗄 Working with SQL & MongoDB databases  
+- 🎨 UI design using Figma  
+- 📌 Familiar with Agile workflow & Jira  
+
+I enjoy turning ideas into clean, functional, and user-friendly applications.
+
+
+## 🛠 Tech Stack
+
+### 🌐 Frontend
+- HTML  
+- CSS  
+- React Native  
+
+### 🔙 Backend
+- Node.js  
+- Express.js  
+- Spring Boot  
+- PHP  
+
+### 🗄 Database
+- MySQL  
+- MongoDB  
+
+### 🧰 Tools
+- Git & GitHub  
+- Figma  
+- Jira  
+- Postman  
+
+
+## 🚀 Featured Projects
+
+### 🌿 GreenLeaf – Plant Shopping Mobile App
+Full-stack mobile application with:
+- User authentication  
+- Cart & checkout system  
+- MongoDB integration  
+- React Native frontend  
+- Node.js backend  
+
+### 🛒 E-Commerce System (Spring Boot)
+- JWT Authentication  
+- MongoDB Atlas  
+- REST API architecture  
+- Mobile frontend integration  
+
+### 🗂 Crime Reporting & Analysis System
+- Role-based login (Citizen / Officer)  
+- Evidence upload  
+- Case status management  
+- PHP + MySQL backend  
+
+
+## 🎯 Currently Improving
+
+- Advanced backend architecture  
+- Clean code practices  
+- System design fundamentals  
+- Problem-solving & logical thinking  
+
+
+## 📫 Connect With Me
+
+- 💼 GitHub: https://github.com/NusratJahaan
+- 📧 Email: jahantonny9@gmail.com
+
+  
+
+⭐ “Always learning. Always building.”
