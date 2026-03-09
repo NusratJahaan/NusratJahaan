@@ -75,7 +75,8 @@ Full-stack mobile application with:
 ## 📫 Connect With Me
 
 - 💼 GitHub: https://github.com/NusratJahaan
-- 📧 Email: jahantonny9@gmail.com
+- 📧 Email:
+  nusrat.jahaan.dev@gmail.com
 
   
 
